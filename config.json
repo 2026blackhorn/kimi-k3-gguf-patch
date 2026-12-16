@@ -1,0 +1,5 @@
+{
+ "variant_repo": "audnai/penclaw-Kimi-K3.0-abliterated-GGUF",
+ "base_repo": "moonshotai/Kimi-K3",
+ "kind": "model"
+}
